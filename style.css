@@ -1,0 +1,231 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0d0d0d;
+  color: #f1f1f1;
+}
+
+/* Navigation */
+header {
+  background: #111;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #00ff99;
+  font-size: 24px;
+  font-weight: bold;
+}
+.logo:hover{
+   color:crimson;
+  font-size: 30px;
+  font-weight: bold;
+
+}
+
+.logo span {
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #f1f1f1;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: crimson;
+  font-size: 22px;
+}
+
+/* Home Section */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10%;
+  flex-wrap: wrap;
+}
+.home .home-img #image{
+  width: 180px;
+  height:180px;
+  border-radius: 50%;
+  border: 2px solid gold;
+   box-shadow: 0 0 10px gold;
+}
+.home .home-img #image:hover{
+  width: 200px;
+  height:200px;
+  border-radius: 50%;
+  border: 2px solid magenta;
+  box-shadow: 0 0 10px mediumvioletred;
+}
+
+.home-content h2 {
+  font-size: 32px;
+}
+
+.home-content h2 span {
+  color:deeppink;
+}
+
+.home-content p {
+  margin: 10px 0 20px;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  color: #fff;
+  background-color: #00cc88;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color:whitesmoke;
+  color: #000;
+
+}
+
+.home-img img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+/* Section Titles */
+section h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #00ff99;
+}
+section h2:hover {
+  font-size: 30px;
+  color: deeppink;
+   transform: scale(1.05);
+}
+.home-content h2 span :hover{
+  color:#00cc88;
+}
+
+
+/* About Section */
+.about {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+/* Skills Section */
+.skills {
+  padding: 50px 10%;
+}
+
+.skill-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.skill {
+  background: #1a1a1a;
+  color: #00ff99;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: 500;
+  border: 1px solid #00ff99;
+}
+.skill:hover{
+  color: deeppink;
+  border: 1px solid deeppink;
+   transform: scale(1.06);
+}
+
+/* Projects Section */
+.projects {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+.project-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.project {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  width: 280px;
+  border: 1px solid #00ff99;
+  transition: transform 0.3s;
+}
+
+.project:hover {
+  transform: scale(1.05);
+  background-color: #f1f1f1;
+  color: #000;
+   border: 1px solid deeppink;
+}
+
+/* Resume Section */
+.resume {
+  padding: 50px 10%;
+  text-align: center;
+}
+
+/* Contact Section */
+.contact {
+  padding: 50px 10%;
+  text-align: center;
+   
+}
+
+.contact a {
+  color: #00ff99;
+  text-decoration: none;
+  
+}
+
+.contact a:hover {
+  text-decoration: underline;
+  color: deeppink;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #aaa;
+ 
+}
